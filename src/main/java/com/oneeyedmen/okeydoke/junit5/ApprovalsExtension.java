@@ -3,7 +3,6 @@ package com.oneeyedmen.okeydoke.junit5;
 import com.oneeyedmen.okeydoke.Approver;
 import com.oneeyedmen.okeydoke.ApproverFactory;
 import com.oneeyedmen.okeydoke.Name;
-import com.oneeyedmen.okeydoke.internal.DirectoryFinder;
 import org.junit.jupiter.api.extension.*;
 
 import java.io.File;
